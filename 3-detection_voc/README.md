@@ -4,7 +4,7 @@ SSDで物体検出
 
 ## Description
 ### 使用データセット
-[Visual Object Classes Challenge 2012](http://host.robots.ox.ac.uk/pascal/VOC/)[1]  
+[Visual Object Classes Challenge 2007](http://host.robots.ox.ac.uk/pascal/VOC/)[1]  
 
 ### 使用ネットワーク
 [SSD-300](https://arxiv.org/abs/1512.02325)[2]  
