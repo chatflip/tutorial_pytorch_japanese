@@ -47,7 +47,8 @@ if __name__ == '__main__':
 
     # AnimeFaceの学習用データ設定
     train_AnimeFace = AnimeFaceDB(
-        args.path2db+'/train', transform=train_transform)
+        os.path.join(args.path2db, 'train'),
+        transform=train_transform)
     train_loader = torch.utils.data.DataLoader(
         dataset=train_AnimeFace, batch_size=args.batch_size,
         shuffle=True, num_workers=args.workers,
@@ -56,7 +57,8 @@ if __name__ == '__main__':
 
     # AnimeFaceの評価用データ設定
     val_AnimeFace = AnimeFaceDB(
-        args.path2db+'/val', transform=val_transform)
+        os.path.join(args.path2db, 'val'),
+        transform=val_transform)
     val_loader = torch.utils.data.DataLoader(
         dataset=val_AnimeFace, batch_size=args.batch_size,
         shuffle=False, num_workers=args.workers,
